@@ -1,0 +1,32 @@
+body {
+  background: black;
+  color: #00ffea;
+  font-family: monospace;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #ff00ff;
+}
+
+.log {
+  border: 1px solid #00ffea;
+  margin: 10px;
+  padding: 10px;
+  box-shadow: 0 0 10px #00ffea;
+}
+
+.time {
+  color: #ffff00;
+  margin-right: 10px;
+}
+
+.type {
+  color: #ff0044;
+  margin-right: 10px;
+}
+
+.msg {
+  color: #00ffea;
+}

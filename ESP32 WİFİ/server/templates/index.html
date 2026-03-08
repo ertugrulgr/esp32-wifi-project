@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>WiFi Security Monitor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>⚡ WiFi Security Monitor ⚡</h1>
+  <div id="logs"></div>
+
+<script>
+async function loadLogs() {
+  const res = await fetch("/logs");
+  const data = await res.json();
+
+  const div = document.getElementById("logs");
+  div.innerHTML = "";
+
+  data.reverse().forEach(log => {
+    div.innerHTML += `
+      <div class="log">
+        <span class="time">${log.time}</span>
+        <span class="type">${log.type}</span>
+        <span class="msg">${log.message}</span>
+      </div>
+    `;
+  });
+}
+
+setInterval(loadLogs, 2000);
+</script>
+</body>
+</html>
